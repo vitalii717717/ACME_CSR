@@ -429,17 +429,4 @@ frontend/
 
 ---
 
-## 📞 Support
-
-For technical support or questions about the campaign management system:
-
-1. Check the API documentation above
-2. Review the codebase comments and type definitions
-3. Refer to Laravel and Vue.js official documentation
-4. Contact the development team
-
----
-
-**Last Updated**: December 2024  
-**Version**: 1.0.0  
-**Authors**: Development Team
+**Authors**: Vitalii Horodnytsyi
