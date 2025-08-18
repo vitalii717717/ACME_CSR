@@ -1,15 +1,5 @@
 # ACME CSR - Campaign Management System
 
-## 📋 Table of Contents
-- [Overview](#overview)
-- [Campaign Status Management](#campaign-status-management)
-- [Administrative Features](#administrative-features)
-- [API Documentation](#api-documentation)
-- [Database Schema](#database-schema)
-- [Frontend Components](#frontend-components)
-- [Best Practices](#best-practices)
-- [Development Guidelines](#development-guidelines)
-
 ## 🎯 Overview
 
 The ACME CSR (Corporate Social Responsibility) platform is a comprehensive campaign management system that allows employees to create, manage, and contribute to charitable campaigns within their organization.
@@ -394,39 +384,6 @@ frontend/
        ];
    });
    ```
-
-### Deployment
-
-1. **Environment Configuration**
-   ```bash
-   # Production environment
-   APP_ENV=production
-   APP_DEBUG=false
-   DB_CONNECTION=mysql
-   CACHE_DRIVER=redis
-   QUEUE_CONNECTION=redis
-   ```
-
-2. **Asset Optimization**
-   ```bash
-   # Build optimized frontend assets
-   npm run build
-   
-   # Optimize backend
-   php artisan config:cache
-   php artisan route:cache
-   php artisan view:cache
-   ```
-
-3. **Database Migrations**
-   ```bash
-   # Run migrations in production
-   php artisan migrate --force
-   
-   # Rollback if needed
-   php artisan migrate:rollback --step=1
-   ```
-
 ---
 
 **Authors**: Vitalii Horodnytsyi
